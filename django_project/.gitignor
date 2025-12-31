@@ -1,0 +1,35 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User-specific files
+$RECYCLE.BIN/
+AppData/
+Cookies/
+Local Settings/
+Temporary Internet Files/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+/staticfiles/
+# VSCode
+.vscode/
+
+# Node.js
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+/staticfiles/
